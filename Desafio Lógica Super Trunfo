@@ -1,0 +1,84 @@
+#incluir <stdio.h>
+#incluir <string.h>
+
+struct Carta {
+char nome[30];
+força interna;
+velocidade interna;
+inteligência interna;
+};
+
+int main() {
+struct Carta carta1, carta2;
+int atributoEscolhido;
+
+// Cadastro das cartas
+printf("=== SUPER TRUNFO ===\n\n");
+
+printf("Digite o nome da Carta 1: ");
+scanf("%s", carta1.nome);
+printf("Forca: ");
+scanf("%d", &carta1.forca);
+printf("Velocidade: ");
+scanf("%d", &carta1.velocidade);
+printf("Inteligencia: ");
+scanf("%d", &carta1.inteligencia);
+
+printf("\nDigite o nome da Carta 2: ");
+scanf("%s", carta2.nome);
+printf("Forca: ");
+scanf("%d", &carta2.forca);
+printf("Velocidade: ");
+scanf("%d", &carta2.velocidade);
+printf("Inteligencia: ");
+scanf("%d", &carta2.inteligencia);
+
+// Escolha do atributo
+printf("\nEscolha o atributo para comparar:\n");
+printf("1 - Forca\n");
+printf("2 - Velocidade\n");
+printf("3 - Inteligencia\n");
+printf("Opcao: ");
+scanf("%d", &atributoEscolhido);
+
+// Estruturas de decisão com operadores relacionais
+printf("\nResultado da rodada:\n");
+
+if (atributoEscolhido == 1) {
+    printf("Comparando FORCA...\n");
+    if (carta1.forca > carta2.forca) {
+        printf("%s venceu!\n", carta1.nome);
+    } else if (carta1.forca < carta2.forca) {
+        printf("%s venceu!\n", carta2.nome);
+    } else {
+        printf("Empate!\n");
+    }
+} 
+else if (atributoEscolhido == 2) {
+    printf("Comparando VELOCIDADE...\n");
+    if (carta1.velocidade > carta2.velocidade) {
+        printf("%s venceu!\n", carta1.nome);
+    } else if (carta1.velocidade < carta2.velocidade) {
+        printf("%s venceu!\n", carta2.nome);
+    } else {
+        printf("Empate!\n");
+    }
+} 
+else if (atributoEscolhido == 3) {
+    printf("Comparando INTELIGENCIA...\n");
+    if (carta1.inteligencia > carta2.inteligencia) {
+        printf("%s venceu!\n", carta1.nome);
+    } else if (carta1.inteligencia < carta2.inteligencia) {
+        printf("%s venceu!\n", carta2.nome);
+    } else {
+        printf("Empate!\n");
+    }
+} 
+else {
+    printf("Atributo invalido!\n");
+}
+
+printf("\n=== Fim da partida ===\n");
+
+return 0;
+}
